@@ -65,7 +65,7 @@ class Menu:
         self.screen.fill(BG_COLOR)
 
         # Titulo y controles basicos
-        title = self.font_title.render("ESCALADA POU", True, TEXT_COLOR)
+        title = self.font_title.render("HAPPY JUMPER", True, TEXT_COLOR)
         controls = self.font_sub.render(
             "A / D o Flechas: Mover   |   Espacio: Saltar   |   ESC / P: Pausa",
             True,
